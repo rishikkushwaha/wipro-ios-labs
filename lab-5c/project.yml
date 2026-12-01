@@ -1,0 +1,19 @@
+name: Lab5C
+
+options:
+  bundleIdPrefix: com.rishikk.wipro
+
+targets:
+  Lab5C:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - Lab5C
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rishikk.wipro.lab5c
+        PRODUCT_NAME: Lab5C
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
