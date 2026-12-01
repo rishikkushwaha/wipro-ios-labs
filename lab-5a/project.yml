@@ -1,0 +1,19 @@
+name: Lab5A
+
+options:
+  bundleIdPrefix: com.rishik.wipro
+
+targets:
+  Lab5A:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - Lab5A
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rishik.wipro.lab5a
+        PRODUCT_NAME: Lab5A
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
