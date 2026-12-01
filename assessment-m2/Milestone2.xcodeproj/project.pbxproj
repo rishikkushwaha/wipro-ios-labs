@@ -1,0 +1,405 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3586D63A2F93DEC8D6CCB2E7 /* DashboardService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B863FD83E5C8EB4F23841C8 /* DashboardService.swift */; };
+		5B87167F38B046D46286B588 /* TaskListViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 412F30BDCF61065845D6A608 /* TaskListViewModelTests.swift */; };
+		8F713484D70DA31860991D80 /* TaskItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CB85FC9EBE3E85BC0C9E4EC /* TaskItem.swift */; };
+		9A78358D5E6873144CAD9DDD /* Milestone2App.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7DB23CD9D2344020181E31D /* Milestone2App.swift */; };
+		B2D1F277A9D25F52988A98F5 /* TaskListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69458580A9E62036F136E3DE /* TaskListView.swift */; };
+		BED949C18320BF113C789F31 /* TaskListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 706F04CC6BEF622841D211E8 /* TaskListViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3D6FA02437A33755DB2385BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 759D259B7371DFCD19C204B2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BED9ADE3B114702B8C733A25;
+			remoteInfo = Milestone2;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		08F949DAD5FC38C2A2478F7F /* Milestone2Tests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = Milestone2Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2CB85FC9EBE3E85BC0C9E4EC /* TaskItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskItem.swift; sourceTree = "<group>"; };
+		412F30BDCF61065845D6A608 /* TaskListViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskListViewModelTests.swift; sourceTree = "<group>"; };
+		4B863FD83E5C8EB4F23841C8 /* DashboardService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardService.swift; sourceTree = "<group>"; };
+		69458580A9E62036F136E3DE /* TaskListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskListView.swift; sourceTree = "<group>"; };
+		706F04CC6BEF622841D211E8 /* TaskListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskListViewModel.swift; sourceTree = "<group>"; };
+		8233B56BE627491A52662C16 /* Milestone2.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Milestone2.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B7DB23CD9D2344020181E31D /* Milestone2App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Milestone2App.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0A10B51F8FED2E4E1A2E60C1 = {
+			isa = PBXGroup;
+			children = (
+				6892840E535D9E24E8CB1CC2 /* Milestone2 */,
+				A45AAA084D122118CE117125 /* Milestone2Tests */,
+				8EA84FA95F9653A1399E4012 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6892840E535D9E24E8CB1CC2 /* Milestone2 */ = {
+			isa = PBXGroup;
+			children = (
+				4B863FD83E5C8EB4F23841C8 /* DashboardService.swift */,
+				B7DB23CD9D2344020181E31D /* Milestone2App.swift */,
+				2CB85FC9EBE3E85BC0C9E4EC /* TaskItem.swift */,
+				69458580A9E62036F136E3DE /* TaskListView.swift */,
+				706F04CC6BEF622841D211E8 /* TaskListViewModel.swift */,
+			);
+			path = Milestone2;
+			sourceTree = "<group>";
+		};
+		8EA84FA95F9653A1399E4012 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8233B56BE627491A52662C16 /* Milestone2.app */,
+				08F949DAD5FC38C2A2478F7F /* Milestone2Tests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A45AAA084D122118CE117125 /* Milestone2Tests */ = {
+			isa = PBXGroup;
+			children = (
+				412F30BDCF61065845D6A608 /* TaskListViewModelTests.swift */,
+			);
+			path = Milestone2Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BED9ADE3B114702B8C733A25 /* Milestone2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 010950F0A5676A10766C7E0D /* Build configuration list for PBXNativeTarget "Milestone2" */;
+			buildPhases = (
+				DD3D6E9465F92A25EB5CB07F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Milestone2;
+			packageProductDependencies = (
+			);
+			productName = Milestone2;
+			productReference = 8233B56BE627491A52662C16 /* Milestone2.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C076E248855E3B7A07A8C07C /* Milestone2Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8CB0D74EF55DF3B37AFBEFD3 /* Build configuration list for PBXNativeTarget "Milestone2Tests" */;
+			buildPhases = (
+				C63BABE7A6B786D8C0495477 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				37548346CB22C6F9A70ABBA3 /* PBXTargetDependency */,
+			);
+			name = Milestone2Tests;
+			packageProductDependencies = (
+			);
+			productName = Milestone2Tests;
+			productReference = 08F949DAD5FC38C2A2478F7F /* Milestone2Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		759D259B7371DFCD19C204B2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 7F81D7C0A544E06CAB88BC00 /* Build configuration list for PBXProject "Milestone2" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0A10B51F8FED2E4E1A2E60C1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8EA84FA95F9653A1399E4012 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BED9ADE3B114702B8C733A25 /* Milestone2 */,
+				C076E248855E3B7A07A8C07C /* Milestone2Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C63BABE7A6B786D8C0495477 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B87167F38B046D46286B588 /* TaskListViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD3D6E9465F92A25EB5CB07F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3586D63A2F93DEC8D6CCB2E7 /* DashboardService.swift in Sources */,
+				9A78358D5E6873144CAD9DDD /* Milestone2App.swift in Sources */,
+				8F713484D70DA31860991D80 /* TaskItem.swift in Sources */,
+				B2D1F277A9D25F52988A98F5 /* TaskListView.swift in Sources */,
+				BED949C18320BF113C789F31 /* TaskListViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		37548346CB22C6F9A70ABBA3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BED9ADE3B114702B8C733A25 /* Milestone2 */;
+			targetProxy = 3D6FA02437A33755DB2385BD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4FE7CA0761D166D8E78AB13A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rishikk.wipro.milestone2;
+				PRODUCT_NAME = Milestone2;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7D8A2B09252A1892EEADA7A0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A54CA81449C736350AA29D60 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rishikk.wipro.milestone2tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Milestone2.app/Milestone2";
+			};
+			name = Debug;
+		};
+		C24B299440D0F0A7A09D3286 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		CF75752FE676F7ECB7895CE0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rishikk.wipro.milestone2;
+				PRODUCT_NAME = Milestone2;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E1F35095B58A7B6881BD061E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rishikk.wipro.milestone2tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Milestone2.app/Milestone2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		010950F0A5676A10766C7E0D /* Build configuration list for PBXNativeTarget "Milestone2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4FE7CA0761D166D8E78AB13A /* Debug */,
+				CF75752FE676F7ECB7895CE0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7F81D7C0A544E06CAB88BC00 /* Build configuration list for PBXProject "Milestone2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D8A2B09252A1892EEADA7A0 /* Debug */,
+				C24B299440D0F0A7A09D3286 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8CB0D74EF55DF3B37AFBEFD3 /* Build configuration list for PBXNativeTarget "Milestone2Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A54CA81449C736350AA29D60 /* Debug */,
+				E1F35095B58A7B6881BD061E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 759D259B7371DFCD19C204B2 /* Project object */;
+}

@@ -1,0 +1,33 @@
+name: Milestone2
+
+options:
+  bundleIdPrefix: com.rishikk.wipro
+
+targets:
+  Milestone2:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - Milestone2
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rishikk.wipro.milestone2
+        PRODUCT_NAME: Milestone2
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+
+  Milestone2Tests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - Milestone2Tests
+    dependencies:
+      - target: Milestone2
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rishikk.wipro.milestone2tests
+        SWIFT_VERSION: 5.0
+        GENERATE_INFOPLIST_FILE: YES
