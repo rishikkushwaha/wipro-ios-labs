@@ -1,0 +1,20 @@
+name: Lab5D
+
+options:
+  bundleIdPrefix: com.rishikk.wipro
+
+targets:
+  Lab5D:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - Lab5D
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rishikk.wipro.lab5d
+        PRODUCT_NAME: Lab5D
+        SWIFT_VERSION: 5.0
+        SWIFT_STRICT_CONCURRENCY: complete
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
