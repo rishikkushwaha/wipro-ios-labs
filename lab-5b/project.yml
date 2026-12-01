@@ -1,0 +1,19 @@
+name: Lab5B
+
+options:
+  bundleIdPrefix: com.rishik.wipro
+
+targets:
+  Lab5B:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - Lab5B
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rishik.wipro.lab5b
+        PRODUCT_NAME: Lab5B
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
