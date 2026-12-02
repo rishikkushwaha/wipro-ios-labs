@@ -1,0 +1,32 @@
+name: StudyFlow
+
+options:
+  bundleIdPrefix: com.rishikk.wipro
+  deploymentTarget:
+    iOS: "17.0"
+
+targets:
+  StudyFlow:
+    type: application
+    platform: iOS
+    sources:
+      - StudyFlow
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rishikk.wipro.studyflow
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+
+  StudyFlowTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - StudyFlowTests
+    dependencies:
+      - target: StudyFlow
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rishikk.wipro.studyflow.tests
+        SWIFT_VERSION: 5.0
+        GENERATE_INFOPLIST_FILE: YES
