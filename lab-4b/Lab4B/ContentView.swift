@@ -24,7 +24,7 @@ class LifecycleManager: ObservableObject {
 
 struct ContentView: View {
 
-    @StateObject private var manager = LifecycleManager()
+    @EnvironmentObject private var manager: LifecycleManager
 
     var body: some View {
 
@@ -69,7 +69,6 @@ struct ContentView: View {
                 print("HOME: onDisappear")
             }
         }
-        .environmentObject(manager)
     }
 }
 
@@ -136,4 +135,5 @@ struct ThirdView: View {
 
 #Preview {
     ContentView()
+        .environmentObject(LifecycleManager())
 }

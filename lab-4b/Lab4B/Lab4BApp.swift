@@ -1,12 +1,14 @@
 import SwiftUI
+import UIKit
 
 @main
 struct Lab4BApp: App {
 
     @UIApplicationDelegateAdaptor(AppDelegate.self)
-    var appDelegate
+    private var appDelegate
 
     @Environment(\.scenePhase) private var scenePhase
+    @StateObject private var lifecycleManager = LifecycleManager()
 
     init() {
         print("APP: Application initialized")
@@ -15,12 +17,19 @@ struct Lab4BApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(lifecycleManager)
+                .task {
+                    if scenePhase == .active {
+                        lifecycleManager.refresh()
+                    }
+                }
                 .onChange(of: scenePhase) { oldPhase, newPhase in
-                    print("SCENE: \(oldPhase) -> \(newPhase)")
+                    print("SCENE: \\(oldPhase) -> \\(newPhase)")
 
                     switch newPhase {
                     case .active:
                         print("SCENE: Application became active")
+                        lifecycleManager.refresh()
                     case .inactive:
                         print("SCENE: Application became inactive")
                     case .background:
@@ -32,8 +41,6 @@ struct Lab4BApp: App {
         }
     }
 }
-
-// MARK: - APP DELEGATE
 
 class AppDelegate: NSObject, UIApplicationDelegate {
 

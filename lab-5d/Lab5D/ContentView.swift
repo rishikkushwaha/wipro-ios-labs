@@ -2,7 +2,8 @@ import SwiftUI
 import UIKit
 
 // Intentionally unsafe: shared mutable state without synchronization.
-final class UnsafeCounter {
+final class UnsafeCounter: @unchecked Sendable {
+    // Deliberately unprotected to demonstrate a data race.
     var value = 0
 }
 
@@ -10,8 +11,8 @@ final class UnsafeCounter {
 actor SafeCounter {
     private var value = 0
 
-    func increment() {
-        value += 1
+    func increment(by amount: Int) {
+        value += amount
     }
 
     func getValue() -> Int {
@@ -116,7 +117,9 @@ final class ConcurrencySafetyViewController: UIViewController {
         safeResultLabel.text = "Actor counter: Running..."
 
         Task {
-            let iterations = 100_000
+            let iterations = 10_000
+            let workerCount = 100
+            let incrementsPerWorker = iterations / workerCount
 
             // R1: Intentionally unsafe concurrent mutation.
             let unsafeCounter = UnsafeCounter()
@@ -135,9 +138,11 @@ final class ConcurrencySafetyViewController: UIViewController {
             let safeCounter = SafeCounter()
 
             await withTaskGroup(of: Void.self) { group in
-                for _ in 0..<iterations {
+                for _ in 0..<workerCount {
                     group.addTask {
-                        await safeCounter.increment()
+                        await safeCounter.increment(
+                            by: incrementsPerWorker
+                        )
                     }
                 }
             }

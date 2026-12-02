@@ -35,6 +35,8 @@ final class PostService {
             )
         } catch is CancellationError {
             throw CancellationError()
+        } catch let error as URLError where error.code == .cancelled {
+            throw CancellationError()
         } catch {
             throw NetworkError.networkFailure(
                 error.localizedDescription
@@ -56,6 +58,8 @@ final class PostService {
         } catch {
             throw NetworkError.decodingFailed
         }
+
+        try Task.checkCancellation()
 
         guard !posts.isEmpty else {
             throw NetworkError.emptyResults

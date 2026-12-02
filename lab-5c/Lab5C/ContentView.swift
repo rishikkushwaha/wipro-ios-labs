@@ -235,7 +235,7 @@ final class TaskGroupViewController: UIViewController {
         ids: [Int]
     ) async throws -> [CourseResult] {
 
-        return try await withThrowingTaskGroup(
+        let results = await withTaskGroup(
             of: CourseResult.self
         ) { group in
 
@@ -251,28 +251,31 @@ final class TaskGroupViewController: UIViewController {
                             course: course,
                             error: nil
                         )
-                    } catch is CancellationError {
-                        throw CancellationError()
                     } catch {
                         return CourseResult(
                             courseID: id,
                             course: nil,
-                            error: "Failed"
+                            error: error is CancellationError
+                                ? "Cancelled"
+                                : "Failed"
                         )
                     }
                 }
             }
 
-            var results: [CourseResult] = []
+            var collectedResults: [CourseResult] = []
 
-            for try await result in group {
-                results.append(result)
+            for await result in group {
+                collectedResults.append(result)
             }
 
-            return results.sorted {
+            return collectedResults.sorted {
                 $0.courseID < $1.courseID
             }
         }
+
+        try Task.checkCancellation()
+        return results
     }
 
     private func formatResults(_ results: [CourseResult]) -> String {
