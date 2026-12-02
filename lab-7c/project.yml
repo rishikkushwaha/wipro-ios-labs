@@ -1,0 +1,20 @@
+name: Lab7C
+
+options:
+  bundleIdPrefix: com.rishikk.wipro
+  deploymentTarget:
+    iOS: "17.0"
+
+targets:
+  Lab7C:
+    type: application
+    platform: iOS
+    sources:
+      - Lab7C
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rishikk.wipro.lab7c
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
