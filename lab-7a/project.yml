@@ -1,0 +1,19 @@
+name: Lab7A
+
+options:
+  bundleIdPrefix: com.rishikk.wipro
+
+targets:
+  Lab7A:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - Lab7A
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rishikk.wipro.lab7a
+        PRODUCT_NAME: Lab7A
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
