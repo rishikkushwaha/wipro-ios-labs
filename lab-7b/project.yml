@@ -1,0 +1,19 @@
+name: Lab7B
+
+options:
+  bundleIdPrefix: com.rishikk.wipro
+
+targets:
+  Lab7B:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - Lab7B
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rishikk.wipro.lab7b
+        PRODUCT_NAME: Lab7B
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
