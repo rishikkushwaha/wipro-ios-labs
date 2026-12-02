@@ -1,0 +1,19 @@
+name: AssessmentM3
+
+options:
+  bundleIdPrefix: com.rishikk.wipro
+  deploymentTarget:
+    iOS: "17.0"
+
+targets:
+  AssessmentM3:
+    type: application
+    platform: iOS
+    sources:
+      - AssessmentM3
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rishikk.wipro.assessmentm3
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
